@@ -1,12 +1,24 @@
-# SrunGuard-ESP32
+# BUCEA-SrunGuard-ESP32
 
 PlatformIO + Arduino firmware for a normal ESP32 development board that keeps a
-router-side Srun campus network session online.
+router-side BUCEA Srun campus network session online.
 
 The ESP32 connects to your router WiFi, then sends the BUCEA/Srun portal login
 request through the router. In a typical router NAT setup, the campus portal
 sees the router-side network identity, so a successful login restores internet
 access for the router.
+
+## Credits
+
+This project is an ESP32/Arduino firmware adaptation built from the login flow,
+encryption routines, and BUCEA portal behavior studied in
+[SudoShutdownNow/BUCEA-srun-login-script](https://github.com/SudoShutdownNow/BUCEA-srun-login-script).
+Thanks to the senior who made that Python script available for BUCEA students.
+
+The original BUCEA Python project also credits
+[coffeehat/BIT-srun-login-script](https://github.com/coffeehat/BIT-srun-login-script)
+and related Srun analysis work. This repository continues that chain, but focuses
+on a small embedded board that keeps a router-side session alive automatically.
 
 ## Configure
 
